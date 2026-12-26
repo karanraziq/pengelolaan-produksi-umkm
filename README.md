@@ -1,2 +1,2 @@
 # pengelolaan-produksi-umkm
-Aplikasi pengelolaan produksi dan persediaan bahan baku UMKM (Go)
+Aplikasi ini adalah program berbasis teks (terminal) berbahasa Go untuk membantu UMKM mencatat persediaan bahan baku dan merencanakan produksi. Pengguna dapat menambah bahan baku dan stoknya, menyusun produk beserta resepnya, menghitung kebutuhan bahan untuk target produksi, mengetahui kapasitas produksi maksimum beserta bahan pembatasnya, serta menghitung biaya produksi, HPP per unit, laba, dan margin.
